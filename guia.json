@@ -1,0 +1,1192 @@
+{
+  "version": 2,
+  "idioma": "de",
+  "temas": {
+    "rutina": "Yo y mi rutina",
+    "trabajo": "Trabajo y estudios",
+    "alemania": "Vivir en Alemania",
+    "ocio": "Ocio y opiniones"
+  },
+  "unidades": [
+    {
+      "id": "presentarme",
+      "nivel": "A2",
+      "tema": "rutina",
+      "titulo": "Presentarme",
+      "resumen": "Quién soy y de dónde vengo",
+      "gramatica": "Presente y preguntas con W-",
+      "explicacion": "El verbo va siempre en segunda posición: «Ich wohne in…», «Seit März wohne ich in…». En las preguntas con W- también: «Wo wohnst du?».",
+      "frases": [
+        { "id": "presentarme-1", "de": "Ich komme aus einer kleinen Stadt.", "es": "Vengo de una ciudad pequeña." },
+        { "id": "presentarme-2", "de": "Seit wann lernst du Deutsch?", "es": "¿Desde cuándo aprendes alemán?" },
+        { "id": "presentarme-3", "de": "Ich lerne seit einem Jahr Deutsch.", "es": "Aprendo alemán desde hace un año." },
+        { "id": "presentarme-4", "de": "Meine Muttersprache ist Spanisch.", "es": "Mi lengua materna es el español." },
+        { "id": "presentarme-5", "de": "Ich wohne mit meiner Familie zusammen.", "es": "Vivo con mi familia." },
+        { "id": "presentarme-6", "de": "Was machst du beruflich?", "es": "¿A qué te dedicas?" },
+        { "id": "presentarme-7", "de": "In meiner Freizeit höre ich gern Musik.", "es": "En mi tiempo libre me gusta escuchar música." },
+        { "id": "presentarme-8", "de": "Kannst du das bitte wiederholen?", "es": "¿Puedes repetirlo, por favor?" },
+        { "id": "presentarme-9", "de": "Ich verstehe viel, aber ich spreche noch langsam.", "es": "Entiendo mucho, pero todavía hablo despacio." },
+        { "id": "presentarme-10", "de": "Wie sagt man das auf Deutsch?", "es": "¿Cómo se dice eso en alemán?" }
+      ],
+      "ideas": [
+        "Preséntate a alguien que acabas de conocer en una fiesta.",
+        "Cuenta por qué aprendes alemán y qué es lo más difícil.",
+        "Describe a una persona importante de tu vida."
+      ],
+      "vocabulario": [
+        { "de": "die Muttersprache", "es": "la lengua materna" },
+        { "de": "der Beruf", "es": "la profesión" },
+        { "de": "die Freizeit", "es": "el tiempo libre" },
+        { "de": "verheiratet", "es": "casado, casada" },
+        { "de": "ledig", "es": "soltero, soltera" },
+        { "de": "kennenlernen", "es": "conocer" },
+        { "de": "stammen aus", "es": "proceder de" },
+        { "de": "sich vorstellen", "es": "presentarse" }
+      ],
+      "libros": [
+        "Begegnungen A2, capítulo 1"
+      ]
+    },
+    {
+      "id": "mi-dia",
+      "nivel": "A2",
+      "tema": "rutina",
+      "titulo": "Un día normal",
+      "resumen": "Horarios, costumbres y tareas de casa",
+      "gramatica": "Verbos separables",
+      "explicacion": "El prefijo se va al final de la frase: «Ich stehe um sieben auf». Con otro verbo, se une: «Ich muss früh aufstehen».",
+      "frases": [
+        { "id": "mi-dia-1", "de": "Ich stehe jeden Tag um sieben Uhr auf.", "es": "Me levanto todos los días a las siete." },
+        { "id": "mi-dia-2", "de": "Zuerst trinke ich einen Kaffee.", "es": "Primero me tomo un café." },
+        { "id": "mi-dia-3", "de": "Danach ziehe ich mich an.", "es": "Después me visto." },
+        { "id": "mi-dia-4", "de": "Ich fahre mit dem Bus zur Arbeit.", "es": "Voy al trabajo en autobús." },
+        { "id": "mi-dia-5", "de": "Mittags esse ich meistens zu Hause.", "es": "Al mediodía suelo comer en casa." },
+        { "id": "mi-dia-6", "de": "Am Nachmittag kaufe ich im Supermarkt ein.", "es": "Por la tarde hago la compra en el supermercado." },
+        { "id": "mi-dia-7", "de": "Abends rufe ich oft meine Eltern an.", "es": "Por la noche llamo a menudo a mis padres." },
+        { "id": "mi-dia-8", "de": "Ich räume am Samstag die Wohnung auf.", "es": "El sábado ordeno el piso." },
+        { "id": "mi-dia-9", "de": "Um wie viel Uhr fängst du an?", "es": "¿A qué hora empiezas?" },
+        { "id": "mi-dia-10", "de": "Vor dem Schlafen lese ich ein bisschen.", "es": "Antes de dormir leo un poco." }
+      ],
+      "ideas": [
+        "Cuenta tu día de hoy desde que te levantaste.",
+        "Compara un lunes con un domingo.",
+        "Explica qué costumbre te gustaría cambiar."
+      ],
+      "vocabulario": [
+        { "de": "aufstehen", "es": "levantarse" },
+        { "de": "sich beeilen", "es": "darse prisa" },
+        { "de": "einkaufen", "es": "hacer la compra" },
+        { "de": "aufräumen", "es": "ordenar" },
+        { "de": "der Alltag", "es": "el día a día" },
+        { "de": "die Gewohnheit", "es": "la costumbre" },
+        { "de": "meistens", "es": "la mayoría de las veces" },
+        { "de": "der Feierabend", "es": "el fin de la jornada" }
+      ],
+      "libros": [
+        "Begegnungen A2, capítulo 1"
+      ]
+    },
+    {
+      "id": "ayer",
+      "nivel": "A2",
+      "tema": "ocio",
+      "titulo": "¿Qué hiciste ayer?",
+      "resumen": "Contar el fin de semana",
+      "gramatica": "Perfekt con haben y sein",
+      "explicacion": "Se forma con «haben» o «sein» y el participio al final. «Sein» se usa con movimiento de un lugar a otro o cambio de estado: «Ich bin gefahren».",
+      "frases": [
+        { "id": "ayer-1", "de": "Gestern habe ich lange geschlafen.", "es": "Ayer dormí hasta tarde." },
+        { "id": "ayer-2", "de": "Am Wochenende bin ich nach Hamburg gefahren.", "es": "El fin de semana fui a Hamburgo." },
+        { "id": "ayer-3", "de": "Wir haben zusammen gekocht.", "es": "Cocinamos juntos." },
+        { "id": "ayer-4", "de": "Hast du den Film schon gesehen?", "es": "¿Ya has visto la película?" },
+        { "id": "ayer-5", "de": "Ich bin zu Hause geblieben.", "es": "Me quedé en casa." },
+        { "id": "ayer-6", "de": "Was hast du am Samstag gemacht?", "es": "¿Qué hiciste el sábado?" },
+        { "id": "ayer-7", "de": "Ich habe meine Freunde getroffen.", "es": "Quedé con mis amigos." },
+        { "id": "ayer-8", "de": "Wir sind bis spät im Park gewesen.", "es": "Estuvimos en el parque hasta tarde." },
+        { "id": "ayer-9", "de": "Ich habe meinen Schlüssel vergessen.", "es": "Me olvidé la llave." },
+        { "id": "ayer-10", "de": "Das hat mir sehr gut gefallen.", "es": "Eso me gustó mucho." }
+      ],
+      "ideas": [
+        "Cuenta qué hiciste el fin de semana pasado.",
+        "Habla de la última película o serie que viste.",
+        "Cuenta algo que te salió mal hace poco."
+      ],
+      "vocabulario": [
+        { "de": "der Ausflug", "es": "la excursión" },
+        { "de": "bleiben", "es": "quedarse" },
+        { "de": "sich ausruhen", "es": "descansar" },
+        { "de": "vergessen", "es": "olvidar" },
+        { "de": "treffen", "es": "quedar con" },
+        { "de": "neulich", "es": "hace poco" },
+        { "de": "vorgestern", "es": "anteayer" },
+        { "de": "passieren", "es": "ocurrir" }
+      ],
+      "libros": [
+        "Begegnungen A2, capítulo 1",
+        "Begegnungen A2, capítulo 2"
+      ]
+    },
+    {
+      "id": "trabajo",
+      "nivel": "A2",
+      "tema": "trabajo",
+      "titulo": "En el trabajo",
+      "resumen": "Tareas, horarios y peticiones",
+      "gramatica": "Verbos modales",
+      "explicacion": "El modal va en segunda posición y el otro verbo, en infinitivo, al final: «Ich muss heute länger arbeiten».",
+      "frases": [
+        { "id": "trabajo-1", "de": "Ich muss heute länger arbeiten.", "es": "Hoy tengo que trabajar más tiempo." },
+        { "id": "trabajo-2", "de": "Kannst du mir kurz helfen?", "es": "¿Puedes ayudarme un momento?" },
+        { "id": "trabajo-3", "de": "Ich möchte einen Termin vereinbaren.", "es": "Quisiera concertar una cita." },
+        { "id": "trabajo-4", "de": "Hier darf man nicht telefonieren.", "es": "Aquí no se puede hablar por teléfono." },
+        { "id": "trabajo-5", "de": "Wann soll ich die E-Mail schicken?", "es": "¿Cuándo debo enviar el correo?" },
+        { "id": "trabajo-6", "de": "Ich will meine Deutschkenntnisse verbessern.", "es": "Quiero mejorar mis conocimientos de alemán." },
+        { "id": "trabajo-7", "de": "Wir haben um zehn Uhr eine Besprechung.", "es": "Tenemos una reunión a las diez." },
+        { "id": "trabajo-8", "de": "Meine Kollegen helfen mir gern.", "es": "A mis compañeros les gusta ayudarme." },
+        { "id": "trabajo-9", "de": "Ich habe morgen frei.", "es": "Mañana tengo libre." },
+        { "id": "trabajo-10", "de": "Können wir das morgen besprechen?", "es": "¿Podemos hablarlo mañana?" }
+      ],
+      "ideas": [
+        "Describe tu trabajo o tus estudios.",
+        "Explica qué tienes que hacer esta semana.",
+        "Pide ayuda a un compañero con un problema concreto."
+      ],
+      "vocabulario": [
+        { "de": "die Besprechung", "es": "la reunión" },
+        { "de": "der Termin", "es": "la cita" },
+        { "de": "vereinbaren", "es": "acordar" },
+        { "de": "absagen", "es": "cancelar" },
+        { "de": "die Kollegin", "es": "la compañera" },
+        { "de": "erledigen", "es": "despachar, hacer" },
+        { "de": "das Gehalt", "es": "el sueldo" },
+        { "de": "die Überstunde", "es": "la hora extra" }
+      ],
+      "libros": [
+        "Begegnungen A2, capítulo 4"
+      ]
+    },
+    {
+      "id": "vivienda",
+      "nivel": "A2",
+      "tema": "alemania",
+      "titulo": "Mi casa",
+      "resumen": "Buscar piso y describirlo",
+      "gramatica": "Preposiciones de lugar: Wo? y Wohin?",
+      "explicacion": "Con in, an, auf, unter, neben… usa dativo si hay posición («in der Küche») y acusativo si hay movimiento hacia un lugar («in die Küche»).",
+      "frases": [
+        { "id": "vivienda-1", "de": "Ich suche eine Wohnung mit zwei Zimmern.", "es": "Busco un piso de dos habitaciones." },
+        { "id": "vivienda-2", "de": "Wie hoch ist die Miete?", "es": "¿Cuánto es el alquiler?" },
+        { "id": "vivienda-3", "de": "Sind die Nebenkosten schon dabei?", "es": "¿Están incluidos ya los gastos?" },
+        { "id": "vivienda-4", "de": "Das Sofa steht neben dem Fenster.", "es": "El sofá está junto a la ventana." },
+        { "id": "vivienda-5", "de": "Ich stelle den Tisch in die Küche.", "es": "Pongo la mesa en la cocina." },
+        { "id": "vivienda-6", "de": "Die Wohnung liegt im dritten Stock.", "es": "El piso está en la tercera planta." },
+        { "id": "vivienda-7", "de": "Die Heizung funktioniert nicht.", "es": "La calefacción no funciona." },
+        { "id": "vivienda-8", "de": "Wann kann ich die Wohnung besichtigen?", "es": "¿Cuándo puedo visitar el piso?" },
+        { "id": "vivienda-9", "de": "In der Nähe gibt es einen Park.", "es": "Cerca hay un parque." },
+        { "id": "vivienda-10", "de": "Meine Nachbarn sind ziemlich laut.", "es": "Mis vecinos son bastante ruidosos." }
+      ],
+      "ideas": [
+        "Describe tu casa, habitación por habitación.",
+        "Llama para preguntar por un piso de alquiler.",
+        "Explica a tu casero algo que se ha roto."
+      ],
+      "vocabulario": [
+        { "de": "die Miete", "es": "el alquiler" },
+        { "de": "die Nebenkosten", "es": "los gastos" },
+        { "de": "der Vermieter", "es": "el casero" },
+        { "de": "das Stockwerk", "es": "la planta" },
+        { "de": "umziehen", "es": "mudarse" },
+        { "de": "einrichten", "es": "amueblar" },
+        { "de": "die Heizung", "es": "la calefacción" },
+        { "de": "der Handwerker", "es": "el técnico" }
+      ],
+      "libros": [
+        "Begegnungen A2, capítulo 7"
+      ]
+    },
+    {
+      "id": "medico",
+      "nivel": "A2",
+      "tema": "alemania",
+      "titulo": "En el médico",
+      "resumen": "Síntomas, citas y consejos",
+      "gramatica": "«seit» + dativo y «sollen»",
+      "explicacion": "«Seit» indica algo que empezó antes y continúa, con el verbo en presente: «Ich habe seit gestern Fieber». «Sollen» transmite el consejo de otra persona.",
+      "frases": [
+        { "id": "medico-1", "de": "Ich brauche einen Termin beim Arzt.", "es": "Necesito una cita con el médico." },
+        { "id": "medico-2", "de": "Ich habe seit gestern Kopfschmerzen.", "es": "Me duele la cabeza desde ayer." },
+        { "id": "medico-3", "de": "Mir ist schlecht.", "es": "Tengo náuseas." },
+        { "id": "medico-4", "de": "Tut es hier weh?", "es": "¿Le duele aquí?" },
+        { "id": "medico-5", "de": "Ich bin gegen Penicillin allergisch.", "es": "Tengo alergia a la penicilina." },
+        { "id": "medico-6", "de": "Sie sollten viel Wasser trinken.", "es": "Debería beber mucha agua." },
+        { "id": "medico-7", "de": "Wie oft muss ich die Tabletten nehmen?", "es": "¿Cada cuánto tengo que tomar las pastillas?" },
+        { "id": "medico-8", "de": "Der Arzt sagt, ich soll im Bett bleiben.", "es": "El médico dice que me quede en cama." },
+        { "id": "medico-9", "de": "Ich brauche eine Krankmeldung.", "es": "Necesito un parte de baja." },
+        { "id": "medico-10", "de": "Gute Besserung!", "es": "¡Que te mejores!" }
+      ],
+      "ideas": [
+        "Llama a una consulta y pide cita.",
+        "Cuenta la última vez que estuviste mal de salud.",
+        "Da consejos a un amigo que duerme mal."
+      ],
+      "vocabulario": [
+        { "de": "die Erkältung", "es": "el resfriado" },
+        { "de": "das Fieber", "es": "la fiebre" },
+        { "de": "das Rezept", "es": "la receta" },
+        { "de": "die Krankenkasse", "es": "el seguro médico" },
+        { "de": "die Untersuchung", "es": "la revisión" },
+        { "de": "wehtun", "es": "doler" },
+        { "de": "sich erholen", "es": "recuperarse" },
+        { "de": "die Apotheke", "es": "la farmacia" }
+      ],
+      "libros": [
+        "Begegnungen A2, capítulo 6"
+      ]
+    },
+    {
+      "id": "compras",
+      "nivel": "A2",
+      "tema": "alemania",
+      "titulo": "De compras",
+      "resumen": "Pedir, comparar y devolver",
+      "gramatica": "Comparativo y superlativo",
+      "explicacion": "Añade -er para comparar («billiger als») y «am …-sten» para el superlativo («am billigsten»). Irregulares: gut, besser, am besten.",
+      "frases": [
+        { "id": "compras-1", "de": "Ich hätte gern ein Kilo Äpfel.", "es": "Quisiera un kilo de manzanas." },
+        { "id": "compras-2", "de": "Haben Sie das auch in Größe M?", "es": "¿Lo tiene también en la talla M?" },
+        { "id": "compras-3", "de": "Diese Jacke ist billiger als die andere.", "es": "Esta chaqueta es más barata que la otra." },
+        { "id": "compras-4", "de": "Kann ich das anprobieren?", "es": "¿Me lo puedo probar?" },
+        { "id": "compras-5", "de": "Der blaue Pullover gefällt mir am besten.", "es": "El jersey azul es el que más me gusta." },
+        { "id": "compras-6", "de": "Ich möchte das gern umtauschen.", "es": "Me gustaría cambiar esto." },
+        { "id": "compras-7", "de": "Kann ich mit Karte zahlen?", "es": "¿Puedo pagar con tarjeta?" },
+        { "id": "compras-8", "de": "Brauchen Sie den Kassenbon?", "es": "¿Necesita el tique?" },
+        { "id": "compras-9", "de": "Auf dem Markt ist das Gemüse frischer.", "es": "En el mercado la verdura es más fresca." },
+        { "id": "compras-10", "de": "Das ist mir leider zu teuer.", "es": "Lamentablemente es demasiado caro para mí." }
+      ],
+      "ideas": [
+        "Devuelve en una tienda algo que no funciona.",
+        "Compara dos tiendas donde compras a menudo.",
+        "Explica qué compraste la última vez y por qué."
+      ],
+      "vocabulario": [
+        { "de": "das Angebot", "es": "la oferta" },
+        { "de": "die Größe", "es": "la talla" },
+        { "de": "anprobieren", "es": "probarse" },
+        { "de": "umtauschen", "es": "cambiar" },
+        { "de": "die Quittung", "es": "el recibo" },
+        { "de": "die Auswahl", "es": "la selección" },
+        { "de": "günstig", "es": "económico" },
+        { "de": "passen", "es": "quedar bien" }
+      ],
+      "libros": [
+        "Begegnungen A2, capítulo 3"
+      ]
+    },
+    {
+      "id": "planes",
+      "nivel": "A2",
+      "tema": "ocio",
+      "titulo": "Hacer planes",
+      "resumen": "Quedar, proponer y rechazar",
+      "gramatica": "Frases con «weil» y «wenn»",
+      "explicacion": "Tras «weil» y «wenn» el verbo conjugado va al final: «Ich komme nicht, weil ich arbeiten muss».",
+      "frases": [
+        { "id": "planes-1", "de": "Hast du Lust, ins Kino zu gehen?", "es": "¿Te apetece ir al cine?" },
+        { "id": "planes-2", "de": "Ich kann nicht kommen, weil ich arbeiten muss.", "es": "No puedo ir porque tengo que trabajar." },
+        { "id": "planes-3", "de": "Wenn das Wetter schön ist, gehen wir spazieren.", "es": "Si hace buen tiempo, vamos a pasear." },
+        { "id": "planes-4", "de": "Wann und wo treffen wir uns?", "es": "¿Cuándo y dónde quedamos?" },
+        { "id": "planes-5", "de": "Passt es dir am Freitag?", "es": "¿Te va bien el viernes?" },
+        { "id": "planes-6", "de": "Ich hole dich um acht Uhr ab.", "es": "Te recojo a las ocho." },
+        { "id": "planes-7", "de": "Leider habe ich schon etwas vor.", "es": "Lamentablemente ya tengo planes." },
+        { "id": "planes-8", "de": "Wir könnten zusammen essen gehen.", "es": "Podríamos ir a comer juntos." },
+        { "id": "planes-9", "de": "Ich freue mich auf das Wochenende.", "es": "Tengo ganas de que llegue el fin de semana." },
+        { "id": "planes-10", "de": "Sag mir Bescheid, wenn du Zeit hast.", "es": "Avísame cuando tengas tiempo." }
+      ],
+      "ideas": [
+        "Propón un plan para el sábado y organiza los detalles.",
+        "Rechaza una invitación y explica por qué.",
+        "Cuenta qué haces cuando llueve y cuando hace sol."
+      ],
+      "vocabulario": [
+        { "de": "die Veranstaltung", "es": "el evento" },
+        { "de": "die Ausstellung", "es": "la exposición" },
+        { "de": "die Eintrittskarte", "es": "la entrada" },
+        { "de": "vorschlagen", "es": "proponer" },
+        { "de": "ausverkauft", "es": "agotado" },
+        { "de": "verpassen", "es": "perderse" },
+        { "de": "abholen", "es": "recoger" },
+        { "de": "Bescheid sagen", "es": "avisar" }
+      ],
+      "libros": [
+        "Menschen A2.2, lección 19",
+        "Begegnungen A2, capítulo 2"
+      ]
+    },
+    {
+      "id": "idiomas",
+      "nivel": "A2",
+      "tema": "rutina",
+      "titulo": "Aprender idiomas",
+      "resumen": "Mi historia con el alemán",
+      "gramatica": "«als» y «wenn» en pasado",
+      "explicacion": "«Als» cuenta algo que pasó una sola vez: «Als ich 20 war…». «Wenn» sirve para lo repetido: «Immer wenn…». Si la subordinada va primero, el verbo principal la sigue.",
+      "frases": [
+        { "id": "idiomas-1", "de": "Als ich zwanzig war, habe ich mit Deutsch angefangen.", "es": "Cuando tenía veinte años, empecé con el alemán." },
+        { "id": "idiomas-2", "de": "Immer wenn ich Musik höre, lerne ich neue Wörter.", "es": "Siempre que escucho música, aprendo palabras nuevas." },
+        { "id": "idiomas-3", "de": "Am besten lerne ich mit Bildern.", "es": "Como mejor aprendo es con imágenes." },
+        { "id": "idiomas-4", "de": "Ich schreibe neue Wörter auf kleine Karten.", "es": "Escribo las palabras nuevas en tarjetas." },
+        { "id": "idiomas-5", "de": "Die Aussprache finde ich nicht so schwierig.", "es": "La pronunciación no me parece tan difícil." },
+        { "id": "idiomas-6", "de": "Welche Sprachen sprichst du?", "es": "¿Qué idiomas hablas?" },
+        { "id": "idiomas-7", "de": "Als ich das erste Mal in Berlin war, habe ich fast nichts verstanden.", "es": "La primera vez que estuve en Berlín, no entendí casi nada." },
+        { "id": "idiomas-8", "de": "Ich möchte ohne Angst sprechen.", "es": "Quiero hablar sin miedo." },
+        { "id": "idiomas-9", "de": "Fehler gehören zum Lernen.", "es": "Los errores forman parte del aprendizaje." },
+        { "id": "idiomas-10", "de": "Kannst du mir einen Tipp geben?", "es": "¿Puedes darme un consejo?" }
+      ],
+      "ideas": [
+        "Cuenta cuándo y por qué empezaste a aprender alemán.",
+        "Explica qué métodos te funcionan y cuáles no.",
+        "Cuenta un malentendido divertido por culpa del idioma."
+      ],
+      "vocabulario": [
+        { "de": "die Aussprache", "es": "la pronunciación" },
+        { "de": "wiederholen", "es": "repetir" },
+        { "de": "sich merken", "es": "memorizar" },
+        { "de": "der Fehler", "es": "el error" },
+        { "de": "üben", "es": "practicar" },
+        { "de": "die Fremdsprache", "es": "la lengua extranjera" },
+        { "de": "verstehen", "es": "entender" },
+        { "de": "der Wortschatz", "es": "el vocabulario" }
+      ],
+      "libros": [
+        "Menschen A2.2, lección 13",
+        "Studio 21 B1, introducción"
+      ]
+    },
+    {
+      "id": "correo",
+      "nivel": "A2",
+      "tema": "alemania",
+      "titulo": "Correo y paquetes",
+      "resumen": "Enviar, recibir y reclamar",
+      "gramatica": "Pasiva en presente",
+      "explicacion": "«Werden» + participio al final: «Das Paket wird abgeholt». Interesa lo que pasa, no quién lo hace.",
+      "frases": [
+        { "id": "correo-1", "de": "Ich möchte dieses Paket nach Spanien schicken.", "es": "Quiero enviar este paquete a España." },
+        { "id": "correo-2", "de": "Wie lange ist das Paket unterwegs?", "es": "¿Cuánto tarda el paquete en llegar?" },
+        { "id": "correo-3", "de": "Das Paket wird morgen geliefert.", "es": "El paquete se entrega mañana." },
+        { "id": "correo-4", "de": "Die Briefe werden jeden Tag abgeholt.", "es": "Las cartas se recogen todos los días." },
+        { "id": "correo-5", "de": "Sie müssen hier unterschreiben.", "es": "Tiene que firmar aquí." },
+        { "id": "correo-6", "de": "Was kostet das Porto?", "es": "¿Cuánto cuesta el franqueo?" },
+        { "id": "correo-7", "de": "Der Absender steht auf der Rückseite.", "es": "El remitente está en el reverso." },
+        { "id": "correo-8", "de": "Mein Paket ist noch nicht angekommen.", "es": "Mi paquete todavía no ha llegado." },
+        { "id": "correo-9", "de": "Der Nachbar hat es für mich angenommen.", "es": "El vecino lo recogió por mí." },
+        { "id": "correo-10", "de": "Ich freue mich sehr über dein Geschenk!", "es": "¡Me hace mucha ilusión tu regalo!" }
+      ],
+      "ideas": [
+        "En la oficina de correos: envía un paquete a tu familia.",
+        "Reclama un paquete que no ha llegado.",
+        "Cuenta el mejor regalo que has recibido."
+      ],
+      "vocabulario": [
+        { "de": "das Paket", "es": "el paquete" },
+        { "de": "der Absender", "es": "el remitente" },
+        { "de": "der Empfänger", "es": "el destinatario" },
+        { "de": "der Briefkasten", "es": "el buzón" },
+        { "de": "der Schalter", "es": "la ventanilla" },
+        { "de": "verschicken", "es": "enviar" },
+        { "de": "unterschreiben", "es": "firmar" },
+        { "de": "auspacken", "es": "desempaquetar" }
+      ],
+      "libros": [
+        "Menschen A2.2, lección 14"
+      ]
+    },
+    {
+      "id": "television",
+      "nivel": "A2",
+      "tema": "ocio",
+      "titulo": "Tele y series",
+      "resumen": "Qué veo y qué recomiendo",
+      "gramatica": "Verbos con dativo y acusativo",
+      "explicacion": "La persona va en dativo y la cosa en acusativo: «Ich zeige dir den Film». Si la cosa es pronombre, va antes: «Ich zeige ihn dir».",
+      "frases": [
+        { "id": "television-1", "de": "Was läuft heute Abend im Fernsehen?", "es": "¿Qué ponen esta noche en la tele?" },
+        { "id": "television-2", "de": "Kannst du mir die Fernbedienung geben?", "es": "¿Puedes darme el mando?" },
+        { "id": "television-3", "de": "Ich empfehle dir diese Serie.", "es": "Te recomiendo esta serie." },
+        { "id": "television-4", "de": "Ich zeige dir meine Lieblingssendung.", "es": "Te enseño mi programa favorito." },
+        { "id": "television-5", "de": "Am liebsten sehe ich Krimis.", "es": "Lo que más me gusta ver son policiacas." },
+        { "id": "television-6", "de": "Ich sehe Filme mit deutschen Untertiteln.", "es": "Veo películas con subtítulos en alemán." },
+        { "id": "television-7", "de": "Der Schauspieler spielt die Hauptrolle.", "es": "El actor hace el papel principal." },
+        { "id": "television-8", "de": "Die Folge war ziemlich langweilig.", "es": "El episodio fue bastante aburrido." },
+        { "id": "television-9", "de": "Erzähl mir bitte nicht das Ende!", "es": "¡No me cuentes el final, por favor!" },
+        { "id": "television-10", "de": "Ich sehe höchstens eine Stunde am Tag fern.", "es": "Veo la tele una hora al día como mucho." }
+      ],
+      "ideas": [
+        "Recomienda una serie y cuenta de qué trata.",
+        "Describe tus costumbres con la tele y el móvil.",
+        "¿Mejor en el cine o en casa? Explica por qué."
+      ],
+      "vocabulario": [
+        { "de": "die Sendung", "es": "el programa" },
+        { "de": "die Fernbedienung", "es": "el mando" },
+        { "de": "der Zuschauer", "es": "el espectador" },
+        { "de": "die Folge", "es": "el episodio" },
+        { "de": "die Hauptrolle", "es": "el papel principal" },
+        { "de": "spannend", "es": "emocionante" },
+        { "de": "empfehlen", "es": "recomendar" },
+        { "de": "der Krimi", "es": "la policiaca" }
+      ],
+      "libros": [
+        "Menschen A2.2, lección 15",
+        "Begegnungen A2, capítulo 2"
+      ]
+    },
+    {
+      "id": "hotel",
+      "nivel": "A2",
+      "tema": "ocio",
+      "titulo": "En el hotel",
+      "resumen": "Reservar, preguntar y orientarme",
+      "gramatica": "Preguntas indirectas",
+      "explicacion": "Tras «Darf ich fragen…» o «Ich würde gern wissen…» el verbo va al final. Sin palabra interrogativa se usa «ob».",
+      "frases": [
+        { "id": "hotel-1", "de": "Ich habe ein Doppelzimmer reserviert.", "es": "He reservado una habitación doble." },
+        { "id": "hotel-2", "de": "Darf ich fragen, wie lange Sie bleiben?", "es": "¿Puedo preguntar cuánto tiempo se queda?" },
+        { "id": "hotel-3", "de": "Ich würde gern wissen, ob das Frühstück inklusive ist.", "es": "Me gustaría saber si el desayuno está incluido." },
+        { "id": "hotel-4", "de": "Bis wann muss ich auschecken?", "es": "¿Hasta qué hora tengo que dejar la habitación?" },
+        { "id": "hotel-5", "de": "Gehen Sie am Restaurant vorbei und dann links.", "es": "Pase por delante del restaurante y luego a la izquierda." },
+        { "id": "hotel-6", "de": "Der Aufzug ist gegenüber von der Rezeption.", "es": "El ascensor está enfrente de la recepción." },
+        { "id": "hotel-7", "de": "In meinem Zimmer ist es zu laut.", "es": "En mi habitación hay demasiado ruido." },
+        { "id": "hotel-8", "de": "Könnten Sie mir bitte ein Handtuch bringen?", "es": "¿Podría traerme una toalla, por favor?" },
+        { "id": "hotel-9", "de": "Haben Sie noch ein ruhigeres Zimmer frei?", "es": "¿Tienen libre una habitación más tranquila?" },
+        { "id": "hotel-10", "de": "Vielen Dank für Ihre Hilfe.", "es": "Muchas gracias por su ayuda." }
+      ],
+      "ideas": [
+        "Llama a un hotel y reserva una habitación.",
+        "Quéjate en recepción por un problema.",
+        "Explica cómo ir desde la entrada hasta tu habitación o tu casa."
+      ],
+      "vocabulario": [
+        { "de": "die Rezeption", "es": "la recepción" },
+        { "de": "das Einzelzimmer", "es": "la habitación individual" },
+        { "de": "die Halbpension", "es": "la media pensión" },
+        { "de": "der Aufenthalt", "es": "la estancia" },
+        { "de": "ausgebucht", "es": "completo" },
+        { "de": "gegenüber", "es": "enfrente" },
+        { "de": "buchen", "es": "reservar" },
+        { "de": "der Aufzug", "es": "el ascensor" }
+      ],
+      "libros": [
+        "Menschen A2.2, lección 16",
+        "Begegnungen A2, capítulo 5"
+      ]
+    },
+    {
+      "id": "dinero",
+      "nivel": "A2",
+      "tema": "trabajo",
+      "titulo": "Dinero y gastos",
+      "resumen": "En el banco y a fin de mes",
+      "gramatica": "Condiciones con «wenn»",
+      "explicacion": "«Wenn» introduce la condición y manda el verbo al final: «Wenn ich genug Geld habe, kaufe ich…».",
+      "frases": [
+        { "id": "dinero-1", "de": "Ich gebe zu viel Geld für Kleidung aus.", "es": "Gasto demasiado dinero en ropa." },
+        { "id": "dinero-2", "de": "Wenn ich genug spare, mache ich eine Reise.", "es": "Si ahorro lo suficiente, hago un viaje." },
+        { "id": "dinero-3", "de": "Ich möchte ein Konto eröffnen.", "es": "Quisiera abrir una cuenta." },
+        { "id": "dinero-4", "de": "Wo ist der nächste Geldautomat?", "es": "¿Dónde está el cajero más cercano?" },
+        { "id": "dinero-5", "de": "Ich habe meine Karte verloren.", "es": "He perdido la tarjeta." },
+        { "id": "dinero-6", "de": "Können Sie die Karte bitte sperren?", "es": "¿Puede bloquear la tarjeta, por favor?" },
+        { "id": "dinero-7", "de": "Die Miete überweise ich am Monatsanfang.", "es": "Hago la transferencia del alquiler a principios de mes." },
+        { "id": "dinero-8", "de": "Am Ende des Monats bleibt nicht viel übrig.", "es": "A fin de mes no queda mucho." },
+        { "id": "dinero-9", "de": "Ich vergleiche immer die Preise.", "es": "Siempre comparo los precios." },
+        { "id": "dinero-10", "de": "Das lohnt sich nicht.", "es": "No vale la pena." }
+      ],
+      "ideas": [
+        "Explica en qué gastas el dinero cada mes.",
+        "En el banco: tu tarjeta no funciona.",
+        "¿Qué haces si te sobra dinero a fin de mes?"
+      ],
+      "vocabulario": [
+        { "de": "das Konto", "es": "la cuenta" },
+        { "de": "überweisen", "es": "transferir" },
+        { "de": "abheben", "es": "sacar dinero" },
+        { "de": "ausgeben", "es": "gastar" },
+        { "de": "sparen", "es": "ahorrar" },
+        { "de": "die Steuer", "es": "el impuesto" },
+        { "de": "das Bargeld", "es": "el efectivo" },
+        { "de": "die Rechnung", "es": "la factura" }
+      ],
+      "libros": [
+        "Begegnungen A2, capítulo 3"
+      ]
+    },
+    {
+      "id": "personas",
+      "nivel": "A2",
+      "tema": "rutina",
+      "titulo": "Personas y animales",
+      "resumen": "Aspecto, carácter y mascotas",
+      "gramatica": "Adjetivos y comparaciones",
+      "explicacion": "Para comparar igualdad usa «so … wie» y para diferencia «-er als». Con «ein/eine», el adjetivo lleva terminación: «ein ruhiger Mensch».",
+      "frases": [
+        { "id": "personas-1", "de": "Meine Schwester ist größer als ich.", "es": "Mi hermana es más alta que yo." },
+        { "id": "personas-2", "de": "Er hat kurze Haare und trägt eine Brille.", "es": "Tiene el pelo corto y lleva gafas." },
+        { "id": "personas-3", "de": "Sie ist ein sehr geduldiger Mensch.", "es": "Es una persona muy paciente." },
+        { "id": "personas-4", "de": "Wir sind so verschieden wie Tag und Nacht.", "es": "Somos tan distintos como el día y la noche." },
+        { "id": "personas-5", "de": "Mein bester Freund bringt mich immer zum Lachen.", "es": "Mi mejor amigo siempre me hace reír." },
+        { "id": "personas-6", "de": "Hast du ein Haustier?", "es": "¿Tienes mascota?" },
+        { "id": "personas-7", "de": "Unser Hund ist treu, aber ein bisschen faul.", "es": "Nuestro perro es fiel, pero un poco vago." },
+        { "id": "personas-8", "de": "Ich habe Angst vor Spinnen.", "es": "Me dan miedo las arañas." },
+        { "id": "personas-9", "de": "Wir verstehen uns sehr gut.", "es": "Nos llevamos muy bien." },
+        { "id": "personas-10", "de": "Das hast du prima gemacht!", "es": "¡Lo has hecho genial!" }
+      ],
+      "ideas": [
+        "Describe a tu mejor amigo o amiga: aspecto y carácter.",
+        "Compárate con alguien de tu familia.",
+        "¿Es bueno tener una mascota en un piso?"
+      ],
+      "vocabulario": [
+        { "de": "geduldig", "es": "paciente" },
+        { "de": "neugierig", "es": "curioso" },
+        { "de": "ordentlich", "es": "ordenado" },
+        { "de": "schlank", "es": "delgado" },
+        { "de": "hilfsbereit", "es": "servicial" },
+        { "de": "das Haustier", "es": "la mascota" },
+        { "de": "treu", "es": "fiel" },
+        { "de": "loben", "es": "elogiar" }
+      ],
+      "libros": [
+        "Begegnungen A2, capítulo 6"
+      ]
+    },
+    {
+      "id": "recuerdos",
+      "nivel": "B1",
+      "tema": "rutina",
+      "titulo": "Mi infancia",
+      "resumen": "Recuerdos y cómo eran las cosas antes",
+      "gramatica": "Präteritum, «als» y «wenn»",
+      "explicacion": "«Als» se usa para algo que ocurrió una sola vez o una etapa del pasado; «wenn», para lo que se repetía. En ambos casos el verbo va al final.",
+      "frases": [
+        { "id": "recuerdos-1", "de": "Als ich klein war, wohnten wir auf dem Land.", "es": "En mi infancia vivíamos en el campo." },
+        { "id": "recuerdos-2", "de": "Früher hatte ich viel mehr Zeit.", "es": "Antes tenía mucho más tiempo." },
+        { "id": "recuerdos-3", "de": "Ich durfte abends nicht lange fernsehen.", "es": "Por la noche no me dejaban ver mucho la tele." },
+        { "id": "recuerdos-4", "de": "Immer wenn es regnete, spielten wir drinnen.", "es": "Siempre que llovía, jugábamos dentro." },
+        { "id": "recuerdos-5", "de": "Mit sechs Jahren kam ich in die Schule.", "es": "Empecé el colegio a los seis años." },
+        { "id": "recuerdos-6", "de": "Meine Großmutter erzählte uns oft Geschichten.", "es": "Mi abuela nos contaba historias a menudo." },
+        { "id": "recuerdos-7", "de": "Ich erinnere mich gern an diese Zeit.", "es": "Me gusta recordar esa época." },
+        { "id": "recuerdos-8", "de": "Damals gab es noch keine Smartphones.", "es": "En aquella época todavía no había móviles inteligentes." },
+        { "id": "recuerdos-9", "de": "Als Kind wollte ich Tiere retten.", "es": "En mi infancia quería salvar animales." },
+        { "id": "recuerdos-10", "de": "Das war eine der schönsten Zeiten meines Lebens.", "es": "Fue una de las épocas más bonitas de mi vida." }
+      ],
+      "ideas": [
+        "Cuenta un recuerdo feliz de tu infancia.",
+        "Compara tu vida de hace diez años con la de ahora.",
+        "Habla de tu primer día en un colegio o trabajo."
+      ],
+      "vocabulario": [
+        { "de": "die Kindheit", "es": "la infancia" },
+        { "de": "die Erinnerung", "es": "el recuerdo" },
+        { "de": "das Märchen", "es": "el cuento" },
+        { "de": "heimlich", "es": "a escondidas" },
+        { "de": "früher", "es": "antes" },
+        { "de": "aufwachsen", "es": "crecer" },
+        { "de": "streng", "es": "estricto" },
+        { "de": "die Großeltern", "es": "los abuelos" }
+      ],
+      "libros": [
+        "Menschen A2.2, lección 20",
+        "Studio 21 B1, unidad 8"
+      ]
+    },
+    {
+      "id": "entrevista",
+      "nivel": "B1",
+      "tema": "trabajo",
+      "titulo": "La entrevista",
+      "resumen": "Experiencia, puntos fuertes y metas",
+      "gramatica": "Infinitivo con «zu»",
+      "explicacion": "Tras expresiones como «Ich habe vor» o «Es ist wichtig», el segundo verbo lleva «zu» y va al final. En los separables se intercala: «anzufangen».",
+      "frases": [
+        { "id": "entrevista-1", "de": "Ich bewerbe mich um die Stelle, weil sie gut zu mir passt.", "es": "Me presento al puesto porque encaja bien conmigo." },
+        { "id": "entrevista-2", "de": "Ich habe drei Jahre Erfahrung in diesem Bereich.", "es": "Tengo tres años de experiencia en este campo." },
+        { "id": "entrevista-3", "de": "Es macht mir Spaß, im Team zu arbeiten.", "es": "Me gusta trabajar en equipo." },
+        { "id": "entrevista-4", "de": "Ich habe vor, mich weiterzubilden.", "es": "Tengo la intención de seguir formándome." },
+        { "id": "entrevista-5", "de": "Zu meinen Stärken gehört, dass ich zuverlässig bin.", "es": "Entre mis puntos fuertes está que cumplo lo que prometo." },
+        { "id": "entrevista-6", "de": "Ich versuche, auch unter Stress ruhig zu bleiben.", "es": "Intento mantener la calma incluso bajo presión." },
+        { "id": "entrevista-7", "de": "Ab wann könnte ich anfangen?", "es": "¿A partir de cuándo podría empezar?" },
+        { "id": "entrevista-8", "de": "Wie sehen die Arbeitszeiten aus?", "es": "¿Cómo es el horario de trabajo?" },
+        { "id": "entrevista-9", "de": "In meinem letzten Job war ich für die Planung zuständig.", "es": "En mi último trabajo me encargaba de la planificación." },
+        { "id": "entrevista-10", "de": "Es ist mir wichtig, neue Dinge zu lernen.", "es": "Para mí es importante aprender cosas nuevas." }
+      ],
+      "ideas": [
+        "Responde: «Erzählen Sie etwas über sich».",
+        "Explica un problema laboral que resolviste.",
+        "Habla de tus metas para los próximos dos años."
+      ],
+      "vocabulario": [
+        { "de": "die Bewerbung", "es": "la candidatura" },
+        { "de": "der Lebenslauf", "es": "el currículum" },
+        { "de": "die Stärke", "es": "el punto fuerte" },
+        { "de": "die Erfahrung", "es": "la experiencia" },
+        { "de": "das Zeugnis", "es": "el título, las notas" },
+        { "de": "der Schulabschluss", "es": "el título escolar" },
+        { "de": "zuverlässig", "es": "de confianza" },
+        { "de": "die Stelle", "es": "el puesto" }
+      ],
+      "libros": [
+        "Menschen A2.2, lección 23",
+        "Studio 21 B1, unidad 3"
+      ]
+    },
+    {
+      "id": "tramites",
+      "nivel": "B1",
+      "tema": "alemania",
+      "titulo": "Trámites y papeles",
+      "resumen": "Oficinas, formularios y dudas",
+      "gramatica": "Preguntas indirectas y cortesía",
+      "explicacion": "Una pregunta indirecta lleva el verbo al final: «Können Sie mir sagen, wo das Büro ist?». Sin palabra interrogativa se usa «ob».",
+      "frases": [
+        { "id": "tramites-1", "de": "Können Sie mir sagen, wo ich mich anmelden kann?", "es": "¿Puede decirme dónde me puedo empadronar?" },
+        { "id": "tramites-2", "de": "Ich wollte fragen, ob Sie noch einen Termin frei haben.", "es": "Quería preguntar si todavía tienen una cita libre." },
+        { "id": "tramites-3", "de": "Welche Unterlagen muss ich mitbringen?", "es": "¿Qué documentos tengo que traer?" },
+        { "id": "tramites-4", "de": "Könnten Sie mir bitte beim Ausfüllen helfen?", "es": "¿Podría ayudarme a rellenarlo, por favor?" },
+        { "id": "tramites-5", "de": "Ich weiß nicht, was dieses Wort bedeutet.", "es": "No sé qué significa esta palabra." },
+        { "id": "tramites-6", "de": "Mein Ausweis ist noch bis Mai gültig.", "es": "Mi documento es válido hasta mayo." },
+        { "id": "tramites-7", "de": "Wie lange dauert die Bearbeitung ungefähr?", "es": "¿Cuánto tarda más o menos la tramitación?" },
+        { "id": "tramites-8", "de": "Ich habe noch keine Antwort bekommen.", "es": "Todavía no he recibido respuesta." },
+        { "id": "tramites-9", "de": "Könnten Sie das bitte etwas langsamer erklären?", "es": "¿Podría explicarlo un poco más despacio, por favor?" },
+        { "id": "tramites-10", "de": "Hier fehlt noch Ihre Unterschrift.", "es": "Aquí falta todavía su firma." }
+      ],
+      "ideas": [
+        "Llama a una oficina para pedir información.",
+        "Explica un trámite que te resultó complicado.",
+        "Reclama porque no has recibido respuesta."
+      ],
+      "vocabulario": [
+        { "de": "der Ausweis", "es": "el documento de identidad" },
+        { "de": "das Formular", "es": "el formulario" },
+        { "de": "ausfüllen", "es": "rellenar" },
+        { "de": "beantragen", "es": "solicitar" },
+        { "de": "gültig", "es": "válido" },
+        { "de": "die Unterschrift", "es": "la firma" },
+        { "de": "die Unterlagen", "es": "los documentos" },
+        { "de": "die Behörde", "es": "la administración" }
+      ],
+      "libros": [
+        "Menschen A2.2, lección 16",
+        "Menschen A2.2, lección 21",
+        "Begegnungen A2, capítulo 4"
+      ]
+    },
+    {
+      "id": "viajes",
+      "nivel": "B1",
+      "tema": "ocio",
+      "titulo": "Viajes con imprevistos",
+      "resumen": "Contar una historia con orden",
+      "gramatica": "«obwohl», «bevor» y «nachdem»",
+      "explicacion": "Con «nachdem», lo que pasó antes va en Plusquamperfekt: «Nachdem wir gegessen hatten, gingen wir los». El verbo conjugado cierra la subordinada.",
+      "frases": [
+        { "id": "viajes-1", "de": "Obwohl es regnete, hatten wir viel Spaß.", "es": "Aunque llovía, nos divertimos mucho." },
+        { "id": "viajes-2", "de": "Bevor wir losgefahren sind, haben wir alles eingepackt.", "es": "Antes de salir, lo empaquetamos todo." },
+        { "id": "viajes-3", "de": "Nachdem wir angekommen waren, suchten wir das Hotel.", "es": "Después de llegar, buscamos el hotel." },
+        { "id": "viajes-4", "de": "Der Zug hatte eine Stunde Verspätung.", "es": "El tren llevaba una hora de retraso." },
+        { "id": "viajes-5", "de": "Wir haben den Anschluss verpasst.", "es": "Perdimos la conexión." },
+        { "id": "viajes-6", "de": "Zum Glück hat uns jemand geholfen.", "es": "Por suerte, alguien nos ayudó." },
+        { "id": "viajes-7", "de": "Am liebsten reise ich mit leichtem Gepäck.", "es": "Lo que más me gusta es viajar con poco equipaje." },
+        { "id": "viajes-8", "de": "Mein Koffer ist nicht angekommen.", "es": "Mi maleta no ha llegado." },
+        { "id": "viajes-9", "de": "Während der Reise habe ich viele Leute kennengelernt.", "es": "Durante el viaje conocí a mucha gente." },
+        { "id": "viajes-10", "de": "Ich würde jederzeit wieder dorthin fahren.", "es": "Volvería allí en cualquier momento." }
+      ],
+      "ideas": [
+        "Cuenta un viaje en el que algo salió mal.",
+        "Recomienda un lugar y explica qué ver.",
+        "¿Viajar solo o en grupo? Explica qué prefieres."
+      ],
+      "vocabulario": [
+        { "de": "die Verspätung", "es": "el retraso" },
+        { "de": "die Abfahrt", "es": "la salida" },
+        { "de": "die Ankunft", "es": "la llegada" },
+        { "de": "die Reifenpanne", "es": "el pinchazo" },
+        { "de": "die Grenze", "es": "la frontera" },
+        { "de": "die Fähre", "es": "el ferri" },
+        { "de": "übernachten", "es": "pasar la noche" },
+        { "de": "der Anschluss", "es": "la conexión" }
+      ],
+      "libros": [
+        "Menschen A2.2, lección 17",
+        "Begegnungen A2, capítulo 5",
+        "Studio 21 B1, unidad 7"
+      ]
+    },
+    {
+      "id": "equipo",
+      "nivel": "B1",
+      "tema": "trabajo",
+      "titulo": "Trabajar con otros",
+      "resumen": "Acuerdos, problemas y soluciones",
+      "gramatica": "Verbos con preposición y «darauf»",
+      "explicacion": "Aprende el verbo con su preposición: «sich freuen auf», «sprechen über». Para cosas se usa da(r)-: «Ich freue mich darauf».",
+      "frases": [
+        { "id": "equipo-1", "de": "Worum geht es in dem Projekt?", "es": "¿De qué trata el proyecto?" },
+        { "id": "equipo-2", "de": "Ich kümmere mich um die Präsentation.", "es": "Yo me encargo de la presentación." },
+        { "id": "equipo-3", "de": "Wir müssen uns auf einen Termin einigen.", "es": "Tenemos que ponernos de acuerdo en una fecha." },
+        { "id": "equipo-4", "de": "Darüber sollten wir noch einmal sprechen.", "es": "Deberíamos volver a hablar de eso." },
+        { "id": "equipo-5", "de": "Du kannst dich auf mich verlassen.", "es": "Puedes confiar en mí." },
+        { "id": "equipo-6", "de": "Ich bin mit dem Ergebnis zufrieden.", "es": "Quedo conforme con el resultado." },
+        { "id": "equipo-7", "de": "Es gab ein Missverständnis.", "es": "Hubo un malentendido." },
+        { "id": "equipo-8", "de": "Es hängt davon ab, wie viel Zeit wir haben.", "es": "Depende de cuánto tiempo tengamos." },
+        { "id": "equipo-9", "de": "Ich habe einen anderen Vorschlag.", "es": "Tengo otra propuesta." },
+        { "id": "equipo-10", "de": "Vielen Dank für deine Rückmeldung.", "es": "Muchas gracias por tus comentarios." }
+      ],
+      "ideas": [
+        "Explica un malentendido y cómo se resolvió.",
+        "Reparte las tareas de un proyecto con tu equipo.",
+        "¿Teletrabajo u oficina? Defiende tu preferencia."
+      ],
+      "vocabulario": [
+        { "de": "sich kümmern um", "es": "encargarse de" },
+        { "de": "sich verlassen auf", "es": "confiar en" },
+        { "de": "abhängen von", "es": "depender de" },
+        { "de": "der Vorschlag", "es": "la propuesta" },
+        { "de": "das Missverständnis", "es": "el malentendido" },
+        { "de": "zuständig für", "es": "responsable de" },
+        { "de": "sich einigen", "es": "ponerse de acuerdo" },
+        { "de": "die Aufgabe", "es": "la tarea" }
+      ],
+      "libros": [
+        "Begegnungen A2, capítulo 4",
+        "Menschen A2.2, lección 18"
+      ]
+    },
+    {
+      "id": "opiniones",
+      "nivel": "B1",
+      "tema": "ocio",
+      "titulo": "Dar mi opinión",
+      "resumen": "Argumentar, asentir y discrepar",
+      "gramatica": "«dass» y conectores",
+      "explicacion": "«Dass» manda el verbo al final. «Deshalb» y «trotzdem» ocupan la primera posición y el verbo va justo después: «Deshalb bleibe ich».",
+      "frases": [
+        { "id": "opiniones-1", "de": "Ich bin der Meinung, dass Sprachen sehr wichtig sind.", "es": "Opino que los idiomas son muy importantes." },
+        { "id": "opiniones-2", "de": "Da bin ich ganz anderer Meinung.", "es": "Yo opino algo muy distinto." },
+        { "id": "opiniones-3", "de": "Einerseits ist es praktisch, andererseits ist es teuer.", "es": "Por un lado es práctico; por otro, es caro." },
+        { "id": "opiniones-4", "de": "Das kommt darauf an.", "es": "Depende." },
+        { "id": "opiniones-5", "de": "Ich finde es gut, dass wir darüber reden.", "es": "Me parece bien que hablemos de ello." },
+        { "id": "opiniones-6", "de": "Ein großer Vorteil ist, dass man Zeit spart.", "es": "Una gran ventaja es que se ahorra tiempo." },
+        { "id": "opiniones-7", "de": "Trotzdem würde ich es noch einmal versuchen.", "es": "Aun así, lo intentaría otra vez." },
+        { "id": "opiniones-8", "de": "Da hast du recht, aber es gibt auch Nachteile.", "es": "En eso tienes razón, pero también hay inconvenientes." },
+        { "id": "opiniones-9", "de": "Meiner Erfahrung nach hilft tägliches Üben.", "es": "Según mi experiencia, practicar a diario ayuda." },
+        { "id": "opiniones-10", "de": "Was hältst du davon?", "es": "¿Qué te parece?" }
+      ],
+      "ideas": [
+        "¿Las redes sociales nos acercan o nos alejan?",
+        "Defiende una opinión que tus amigos no comparten.",
+        "¿Vivir en la ciudad o en el campo? Da ventajas y desventajas."
+      ],
+      "vocabulario": [
+        { "de": "der Vorteil", "es": "la ventaja" },
+        { "de": "der Nachteil", "es": "el inconveniente" },
+        { "de": "zustimmen", "es": "estar de acuerdo" },
+        { "de": "widersprechen", "es": "contradecir" },
+        { "de": "überzeugen", "es": "convencer" },
+        { "de": "die Ansicht", "es": "la opinión" },
+        { "de": "entweder … oder", "es": "o … o" },
+        { "de": "trotzdem", "es": "aun así" }
+      ],
+      "libros": [
+        "Begegnungen A2, capítulo 8",
+        "Studio 21 B1, unidad 10"
+      ]
+    },
+    {
+      "id": "suenos",
+      "nivel": "B1",
+      "tema": "rutina",
+      "titulo": "Si pudiera…",
+      "resumen": "Deseos, consejos e hipótesis",
+      "gramatica": "Konjunktiv II",
+      "explicacion": "Para lo irreal: «hätte», «wäre», «könnte» o «würde» + infinitivo. «Wenn ich mehr Zeit hätte, würde ich reisen».",
+      "frases": [
+        { "id": "suenos-1", "de": "Wenn ich mehr Zeit hätte, würde ich Gitarre lernen.", "es": "Si tuviera más tiempo, aprendería a tocar la guitarra." },
+        { "id": "suenos-2", "de": "Ich wäre jetzt gern am Meer.", "es": "Ahora me gustaría estar en el mar." },
+        { "id": "suenos-3", "de": "An deiner Stelle würde ich mit ihr sprechen.", "es": "En tu lugar, yo hablaría con ella." },
+        { "id": "suenos-4", "de": "Was würdest du mit einer Million Euro machen?", "es": "¿Qué harías con un millón de euros?" },
+        { "id": "suenos-5", "de": "Wenn ich könnte, würde ich weniger arbeiten.", "es": "Si pudiera, trabajaría menos." },
+        { "id": "suenos-6", "de": "Es wäre schön, wenn du mitkommen könntest.", "es": "Estaría bien que pudieras venir." },
+        { "id": "suenos-7", "de": "Ich hätte gern einen Hund.", "es": "Me gustaría tener un perro." },
+        { "id": "suenos-8", "de": "Du solltest dir mehr Pausen gönnen.", "es": "Deberías permitirte más descansos." },
+        { "id": "suenos-9", "de": "Ich träume davon, ein eigenes Café zu eröffnen.", "es": "Sueño con abrir mi propia cafetería." },
+        { "id": "suenos-10", "de": "In fünf Jahren möchte ich fließend Deutsch sprechen.", "es": "Dentro de cinco años quiero hablar alemán con fluidez." }
+      ],
+      "ideas": [
+        "¿Qué harías con un año libre?",
+        "Aconseja a un amigo que quiere dejar su trabajo.",
+        "Describe tu día perfecto sin límites."
+      ],
+      "vocabulario": [
+        { "de": "der Wunsch", "es": "el deseo" },
+        { "de": "sich wünschen", "es": "desear" },
+        { "de": "träumen von", "es": "soñar con" },
+        { "de": "die Bildung", "es": "la educación" },
+        { "de": "das Ziel", "es": "la meta" },
+        { "de": "möglich", "es": "posible" },
+        { "de": "an deiner Stelle", "es": "en tu lugar" },
+        { "de": "verwirklichen", "es": "hacer realidad" }
+      ],
+      "libros": [
+        "Studio 21 B1, unidad 5",
+        "Begegnungen A2, capítulo 3"
+      ]
+    },
+    {
+      "id": "sociedad",
+      "nivel": "B1",
+      "tema": "alemania",
+      "titulo": "La vida en común",
+      "resumen": "Medio ambiente, medios y convivencia",
+      "gramatica": "Pasiva y frases de relativo",
+      "explicacion": "Pasiva: «werden» + participio, «Der Müll wird getrennt». El relativo concuerda con el nombre en género y número; el caso depende de su función: «der Mann, den ich kenne».",
+      "frases": [
+        { "id": "sociedad-1", "de": "In Deutschland wird der Müll getrennt.", "es": "En Alemania se separa la basura." },
+        { "id": "sociedad-2", "de": "Das ist etwas, das mich wirklich interessiert.", "es": "Eso es algo que me interesa de verdad." },
+        { "id": "sociedad-3", "de": "Die Straße wird gerade repariert.", "es": "Están arreglando la calle." },
+        { "id": "sociedad-4", "de": "Ich kenne viele Leute, die kein Auto haben.", "es": "Conozco a mucha gente que no tiene coche." },
+        { "id": "sociedad-5", "de": "Der Artikel, den ich gelesen habe, war spannend.", "es": "El artículo que leí era muy interesante." },
+        { "id": "sociedad-6", "de": "Man sollte weniger Plastik verwenden.", "es": "Se debería usar menos plástico." },
+        { "id": "sociedad-7", "de": "Ich fahre Rad, um die Umwelt zu schützen.", "es": "Voy en bici para proteger el medio ambiente." },
+        { "id": "sociedad-8", "de": "Nachts muss man hier leise sein.", "es": "Aquí por la noche hay que guardar silencio." },
+        { "id": "sociedad-9", "de": "Ich engagiere mich in einem Verein.", "es": "Colaboro en una asociación." },
+        { "id": "sociedad-10", "de": "Es überrascht mich, wie pünktlich die Leute sind.", "es": "Me sorprende lo puntual que es la gente." }
+      ],
+      "ideas": [
+        "Compara una costumbre alemana con una de tu país.",
+        "Resume una noticia reciente y da tu opinión.",
+        "¿Qué haces tú por el medio ambiente?"
+      ],
+      "vocabulario": [
+        { "de": "der Müll", "es": "la basura" },
+        { "de": "trennen", "es": "separar" },
+        { "de": "die Nachrichten", "es": "las noticias" },
+        { "de": "der Verein", "es": "la asociación" },
+        { "de": "die Umwelt", "es": "el medio ambiente" },
+        { "de": "schützen", "es": "proteger" },
+        { "de": "die Regel", "es": "la norma" },
+        { "de": "Rücksicht nehmen", "es": "ser considerado" }
+      ],
+      "libros": [
+        "Begegnungen A2, capítulo 8",
+        "Menschen A2.2, lección 14",
+        "Menschen A2.2, lección 23"
+      ]
+    },
+    {
+      "id": "pareja",
+      "nivel": "B1",
+      "tema": "rutina",
+      "titulo": "Amor y convivencia",
+      "resumen": "Relaciones, tópicos y conflictos",
+      "gramatica": "Infinitivo con «zu» y adjetivos con un- y -los",
+      "explicacion": "«Ich habe keine Lust, zu streiten». El prefijo «un-» niega (unzufrieden) y «-los» significa sin (arbeitslos, sorglos).",
+      "frases": [
+        { "id": "pareja-1", "de": "Es ist nicht leicht, immer ehrlich zu sein.", "es": "No es fácil decir siempre la verdad." },
+        { "id": "pareja-2", "de": "Ich habe keine Lust, darüber zu streiten.", "es": "No tengo ganas de discutir por eso." },
+        { "id": "pareja-3", "de": "Sie haben sich bei der Arbeit kennengelernt.", "es": "Se conocieron en el trabajo." },
+        { "id": "pareja-4", "de": "Mir ist wichtig, dass wir uns vertrauen.", "es": "Para mí es importante que confiemos el uno en el otro." },
+        { "id": "pareja-5", "de": "Wir teilen uns die Hausarbeit.", "es": "Nos repartimos las tareas de casa." },
+        { "id": "pareja-6", "de": "Das ist doch nur ein Klischee.", "es": "Eso no es más que un tópico." },
+        { "id": "pareja-7", "de": "Ich war mit der Situation unzufrieden.", "es": "La situación no me convencía." },
+        { "id": "pareja-8", "de": "Sie haben sich im Sommer getrennt.", "es": "Se separaron en verano." },
+        { "id": "pareja-9", "de": "Hör mir bitte erst einmal zu.", "es": "Primero escúchame, por favor." },
+        { "id": "pareja-10", "de": "Wir haben beschlossen, zusammenzuziehen.", "es": "Hemos decidido irnos a vivir juntos." }
+      ],
+      "ideas": [
+        "¿Qué es lo más importante en una relación?",
+        "Habla de un tópico sobre hombres y mujeres: ¿es cierto?",
+        "Cuenta cómo resuelves los conflictos en casa."
+      ],
+      "vocabulario": [
+        { "de": "die Beziehung", "es": "la relación" },
+        { "de": "sich verlieben", "es": "enamorarse" },
+        { "de": "sich streiten", "es": "discutir" },
+        { "de": "vertrauen", "es": "confiar" },
+        { "de": "die Trennung", "es": "la separación" },
+        { "de": "ehrlich", "es": "sincero" },
+        { "de": "sich verstehen", "es": "llevarse bien" },
+        { "de": "das Klischee", "es": "el tópico" }
+      ],
+      "libros": [
+        "Studio 21 B1, unidad 3",
+        "Begegnungen A2, capítulo 6"
+      ]
+    },
+    {
+      "id": "imprevistos",
+      "nivel": "B1",
+      "tema": "alemania",
+      "titulo": "Problemas del día a día",
+      "resumen": "Pérdidas, estrés y soluciones",
+      "gramatica": "«deshalb», «darum», «deswegen»",
+      "explicacion": "Expresan la consecuencia y ocupan la primera posición; después va el verbo: «Ich war krank, deshalb blieb ich zu Hause».",
+      "frases": [
+        { "id": "imprevistos-1", "de": "Mir wurde das Portemonnaie gestohlen.", "es": "Me han robado la cartera." },
+        { "id": "imprevistos-2", "de": "Ich möchte eine Anzeige erstatten.", "es": "Quiero poner una denuncia." },
+        { "id": "imprevistos-3", "de": "Der Bus kam nicht, deshalb bin ich zu spät.", "es": "El autobús no vino, por eso llego tarde." },
+        { "id": "imprevistos-4", "de": "Ich bin ziemlich gestresst, darum brauche ich eine Pause.", "es": "Tengo bastante estrés, por eso necesito un descanso." },
+        { "id": "imprevistos-5", "de": "Du könntest früher ins Bett gehen.", "es": "Podrías acostarte antes." },
+        { "id": "imprevistos-6", "de": "Ich habe mich ausgesperrt.", "es": "Me he quedado fuera sin llaves." },
+        { "id": "imprevistos-7", "de": "Was ist denn passiert?", "es": "¿Qué ha pasado?" },
+        { "id": "imprevistos-8", "de": "Mach dir keine Sorgen, wir finden eine Lösung.", "es": "No te preocupes, encontraremos una solución." },
+        { "id": "imprevistos-9", "de": "Ich habe das Gefühl, dass mir alles zu viel wird.", "es": "Siento que todo me supera." },
+        { "id": "imprevistos-10", "de": "An Ihrer Stelle würde ich sofort anrufen.", "es": "En su lugar, yo llamaría enseguida." }
+      ],
+      "ideas": [
+        "Denuncia en la policía que has perdido la cartera.",
+        "Cuenta un día en que todo salió mal.",
+        "¿Qué te causa estrés y qué haces para evitarlo?"
+      ],
+      "vocabulario": [
+        { "de": "der Diebstahl", "es": "el robo" },
+        { "de": "die Anzeige", "es": "la denuncia" },
+        { "de": "verlieren", "es": "perder" },
+        { "de": "die Versicherung", "es": "el seguro" },
+        { "de": "die Lösung", "es": "la solución" },
+        { "de": "der Ratschlag", "es": "el consejo" },
+        { "de": "kaputt", "es": "roto" },
+        { "de": "die Ursache", "es": "la causa" }
+      ],
+      "libros": [
+        "Studio 21 B1, unidad 2",
+        "Menschen A2.2, lección 21",
+        "Menschen A2.2, lección 22"
+      ]
+    },
+    {
+      "id": "pasado-comun",
+      "nivel": "B1",
+      "tema": "ocio",
+      "titulo": "Tiempo e historia",
+      "resumen": "Momentos que lo cambiaron todo",
+      "gramatica": "«während» y Präteritum irregular",
+      "explicacion": "«Während» une dos acciones simultáneas, con el verbo al final. Verbos irregulares en Präteritum: gehen, ging; kommen, kam; finden, fand; bleiben, blieb.",
+      "frases": [
+        { "id": "pasado-comun-1", "de": "Während ich koche, höre ich Podcasts.", "es": "Mientras cocino, escucho pódcast." },
+        { "id": "pasado-comun-2", "de": "Die Zeit vergeht viel zu schnell.", "es": "El tiempo pasa demasiado rápido." },
+        { "id": "pasado-comun-3", "de": "1989 fiel die Berliner Mauer.", "es": "En 1989 cayó el Muro de Berlín." },
+        { "id": "pasado-comun-4", "de": "Viele Menschen gingen auf die Straße.", "es": "Mucha gente salió a la calle." },
+        { "id": "pasado-comun-5", "de": "Ich nehme mir Zeit zum Lesen.", "es": "Me tomo tiempo para leer." },
+        { "id": "pasado-comun-6", "de": "Das hat mich wirklich überrascht.", "es": "Eso me sorprendió de verdad." },
+        { "id": "pasado-comun-7", "de": "Auf dem Foto sieht man einen großen Platz.", "es": "En la foto se ve una plaza grande." },
+        { "id": "pasado-comun-8", "de": "Damals begann ein neuer Abschnitt in meinem Leben.", "es": "Entonces empezó una nueva etapa en mi vida." },
+        { "id": "pasado-comun-9", "de": "Das Gebäude wurde nach dem Krieg wieder aufgebaut.", "es": "El edificio se reconstruyó después de la guerra." },
+        { "id": "pasado-comun-10", "de": "Ich weiß noch genau, wo ich an diesem Tag war.", "es": "Recuerdo muy bien dónde estaba ese día." }
+      ],
+      "ideas": [
+        "Cuenta un acontecimiento histórico de tu país.",
+        "Describe una foto importante para ti.",
+        "¿En qué gastas demasiado tiempo? ¿Para qué te falta?"
+      ],
+      "vocabulario": [
+        { "de": "das Ereignis", "es": "el acontecimiento" },
+        { "de": "die Geschichte", "es": "la historia" },
+        { "de": "der Krieg", "es": "la guerra" },
+        { "de": "die Mauer", "es": "el muro" },
+        { "de": "überrascht", "es": "sorprendido" },
+        { "de": "das Jahrhundert", "es": "el siglo" },
+        { "de": "dauern", "es": "durar" },
+        { "de": "vergehen", "es": "pasar (el tiempo)" }
+      ],
+      "libros": [
+        "Studio 21 B1, unidad 1"
+      ]
+    },
+    {
+      "id": "clima",
+      "nivel": "B1",
+      "tema": "alemania",
+      "titulo": "Clima y medio ambiente",
+      "resumen": "Causas, pronósticos y soluciones",
+      "gramatica": "«wegen», futuro y «je … desto»",
+      "explicacion": "«Wegen» lleva genitivo: «wegen des Wetters». El futuro es «werden» + infinitivo. «Je» manda el verbo al final y «desto» va seguido de comparativo y verbo.",
+      "frases": [
+        { "id": "clima-1", "de": "Wegen des Sturms fahren heute keine Züge.", "es": "Por la tormenta, hoy no circulan trenes." },
+        { "id": "clima-2", "de": "Morgen wird es stark regnen.", "es": "Mañana lloverá mucho." },
+        { "id": "clima-3", "de": "Je mehr wir verbrauchen, desto größer wird das Problem.", "es": "Cuanto más consumimos, mayor es el problema." },
+        { "id": "clima-4", "de": "Die Sommer werden immer heißer.", "es": "Los veranos son cada vez más calurosos." },
+        { "id": "clima-5", "de": "Ich fahre nicht mit dem Auto, sondern mit dem Rad.", "es": "No voy en coche, sino en bici." },
+        { "id": "clima-6", "de": "Wir sollten Energie sparen.", "es": "Deberíamos ahorrar energía." },
+        { "id": "clima-7", "de": "Das Klima verändert sich schnell.", "es": "El clima cambia rápido." },
+        { "id": "clima-8", "de": "Bei uns gibt es oft Hochwasser.", "es": "En mi zona hay inundaciones a menudo." },
+        { "id": "clima-9", "de": "Was kann jeder Einzelne tun?", "es": "¿Qué puede hacer cada uno?" },
+        { "id": "clima-10", "de": "Ich trage lieber eine Mehrwegflasche bei mir.", "es": "Prefiero llevar una botella reutilizable." }
+      ],
+      "ideas": [
+        "Compara el clima de tu país con el de Alemania.",
+        "¿Cómo será el mundo dentro de 30 años?",
+        "Propón tres medidas para tu ciudad y justifícalas."
+      ],
+      "vocabulario": [
+        { "de": "die Hitze", "es": "el calor" },
+        { "de": "das Gewitter", "es": "la tormenta" },
+        { "de": "die Vorhersage", "es": "el pronóstico" },
+        { "de": "verbrauchen", "es": "consumir" },
+        { "de": "die Energie", "es": "la energía" },
+        { "de": "die Überschwemmung", "es": "la inundación" },
+        { "de": "der Klimawandel", "es": "el cambio climático" },
+        { "de": "verschmutzen", "es": "contaminar" }
+      ],
+      "libros": [
+        "Studio 21 B1, unidad 6",
+        "Menschen A2.2, lección 18",
+        "Begegnungen A2, capítulo 8"
+      ]
+    },
+    {
+      "id": "meter-la-pata",
+      "nivel": "B1",
+      "tema": "trabajo",
+      "titulo": "Meter la pata",
+      "resumen": "Disculpas, normas y situaciones incómodas",
+      "gramatica": "«obwohl», Plusquamperfekt y Partizip I",
+      "explicacion": "Plusquamperfekt: «hatte» o «war» + participio, para lo que ocurrió antes. El Partizip I (infinitivo + d) funciona como adjetivo: «ein passendes Geschenk».",
+      "frases": [
+        { "id": "meter-la-pata-1", "de": "Das ist mir wirklich peinlich.", "es": "Me da mucha vergüenza." },
+        { "id": "meter-la-pata-2", "de": "Entschuldigung, das war keine Absicht.", "es": "Perdón, ha sido sin querer." },
+        { "id": "meter-la-pata-3", "de": "Ich hatte den Termin völlig vergessen.", "es": "Se me había olvidado por completo la cita." },
+        { "id": "meter-la-pata-4", "de": "Obwohl ich pünktlich losging, kam ich zu spät.", "es": "Aunque salí a tiempo, llegué tarde." },
+        { "id": "meter-la-pata-5", "de": "Das kann jedem passieren.", "es": "Eso le puede pasar a cualquiera." },
+        { "id": "meter-la-pata-6", "de": "Soll ich die Schuhe ausziehen?", "es": "¿Me quito los zapatos?" },
+        { "id": "meter-la-pata-7", "de": "In meinem Land ist das ganz normal.", "es": "En mi país eso es muy normal." },
+        { "id": "meter-la-pata-8", "de": "Wenn man eingeladen ist, sollte man etwas mitbringen.", "es": "Si te invitan, deberías llevar algo." },
+        { "id": "meter-la-pata-9", "de": "Ich habe aus Versehen die falsche Nachricht geschickt.", "es": "He enviado sin querer el mensaje equivocado." },
+        { "id": "meter-la-pata-10", "de": "Schwamm drüber!", "es": "¡Pelillos a la mar!" }
+      ],
+      "ideas": [
+        "Cuenta una situación en la que pasaste vergüenza.",
+        "Discúlpate con un compañero por un error tuyo.",
+        "Explica a un extranjero las normas de cortesía de tu país."
+      ],
+      "vocabulario": [
+        { "de": "peinlich", "es": "vergonzoso" },
+        { "de": "das Missgeschick", "es": "el percance" },
+        { "de": "sich entschuldigen", "es": "disculparse" },
+        { "de": "höflich", "es": "educado" },
+        { "de": "das Benehmen", "es": "los modales" },
+        { "de": "aus Versehen", "es": "sin querer" },
+        { "de": "der Unfall", "es": "el accidente" },
+        { "de": "verzeihen", "es": "perdonar" }
+      ],
+      "libros": [
+        "Studio 21 B1, unidad 7",
+        "Studio 21 B1, unidad 4",
+        "Menschen A2.2, lección 24"
+      ]
+    },
+    {
+      "id": "migracion",
+      "nivel": "B1",
+      "tema": "alemania",
+      "titulo": "Entre dos países",
+      "resumen": "Generaciones, hogar y volver a empezar",
+      "gramatica": "«seit», «lassen» y «weder … noch»",
+      "explicacion": "«Seit» introduce una frase con el verbo al final: «Seit ich hier wohne…». «Lassen» + infinitivo: encargar algo («Ich lasse es übersetzen») o permitirlo.",
+      "frases": [
+        { "id": "migracion-1", "de": "Seit ich hier lebe, bin ich selbstständiger.", "es": "Desde que vivo aquí, soy más independiente." },
+        { "id": "migracion-2", "de": "Ich habe meine Zeugnisse übersetzen lassen.", "es": "He mandado traducir mis títulos." },
+        { "id": "migracion-3", "de": "Am Anfang kannte ich weder die Stadt noch die Leute.", "es": "Al principio no conocía ni la ciudad ni a la gente." },
+        { "id": "migracion-4", "de": "Heimat ist für mich dort, wo meine Freunde sind.", "es": "Para mí, el hogar está donde están mis amigos." },
+        { "id": "migracion-5", "de": "Meine Großeltern sind damals ausgewandert.", "es": "Mis abuelos emigraron en aquella época." },
+        { "id": "migracion-6", "de": "Ich vermisse vor allem das Essen.", "es": "Echo de menos sobre todo la comida." },
+        { "id": "migracion-7", "de": "Man gewöhnt sich mit der Zeit daran.", "es": "Uno se acostumbra con el tiempo." },
+        { "id": "migracion-8", "de": "Ich spreche nicht nur Spanisch, sondern auch Deutsch.", "es": "No solo hablo español, sino también alemán." },
+        { "id": "migracion-9", "de": "Es könnte sein, dass ich länger bleibe.", "es": "Puede que me quede más tiempo." },
+        { "id": "migracion-10", "de": "Die Entscheidung ist mir nicht leichtgefallen.", "es": "No fue una decisión fácil para mí." }
+      ],
+      "ideas": [
+        "¿Qué significa «hogar» para ti?",
+        "Cuenta la historia de alguien que se fue a otro país.",
+        "¿En qué se diferencian tu generación y la de tus abuelos?"
+      ],
+      "vocabulario": [
+        { "de": "die Heimat", "es": "la tierra, el hogar" },
+        { "de": "auswandern", "es": "emigrar" },
+        { "de": "die Fremde", "es": "el extranjero" },
+        { "de": "vermissen", "es": "echar de menos" },
+        { "de": "die Hoffnung", "es": "la esperanza" },
+        { "de": "sich gewöhnen an", "es": "acostumbrarse a" },
+        { "de": "das Visum", "es": "el visado" },
+        { "de": "die Staatsangehörigkeit", "es": "la nacionalidad" }
+      ],
+      "libros": [
+        "Studio 21 B1, unidad 9",
+        "Studio 21 B1, unidad 8",
+        "Menschen A2.2, lección 24"
+      ]
+    }
+  ],
+  "refuerzos": {
+    "perfekt": "Cuenta con detalle qué hiciste ayer, de la mañana a la noche. Vigila «haben» o «sein» y el participio al final.",
+    "casos": "Describe qué hay en tu habitación y qué regalarías a tres personas. Vigila acusativo y dativo.",
+    "orden": "Da cinco razones por las que aprendes alemán usando «weil» y «dass». Vigila el verbo al final.",
+    "articulos": "Describe diez objetos que ves ahora mismo. Di cada uno con der, die o das.",
+    "preposiciones": "Explica cómo ir de tu casa al trabajo o al supermercado, paso a paso.",
+    "verbos": "Cuenta qué hacen cada día dos personas que conoces: «er/sie…», «sie…».",
+    "konjunktiv": "Explica qué harías si te tocara la lotería. Usa «würde», «hätte» y «wäre».",
+    "adjetivos": "Describe la ropa y el aspecto de tres personas. Vigila las terminaciones de los adjetivos.",
+    "vocabulario": "Explica tu trabajo o tu afición sin usar palabras en español. Si no sabes una, descríbela."
+  },
+  "tareasB1": [
+    {
+      "id": "plan-1",
+      "tipo": "Planear algo juntos",
+      "texto": "Un compañero de clase se muda y quieres organizar con otra persona una fiesta de despedida. Haz propuestas sobre lugar, comida, regalo e invitados, y reacciona a lo que podría decir la otra persona."
+    },
+    {
+      "id": "tema-1",
+      "tipo": "Presentar un tema",
+      "texto": "Presenta el tema «¿Necesitan los niños un móvil?». Introduce el tema, cuenta tu experiencia, explica la situación en tu país, da ventajas e inconvenientes con tu opinión y cierra dando las gracias."
+    },
+    {
+      "id": "opinion-1",
+      "tipo": "Opinar y responder",
+      "texto": "Alguien acaba de presentar el tema «Trabajar desde casa». Di qué te ha parecido, haz una pregunta y responde: «Könnten Sie sich vorstellen, nur zu Hause zu arbeiten?»."
+    },
+    {
+      "id": "plan-2",
+      "tipo": "Planear algo juntos",
+      "texto": "Queréis hacer una excursión de un día con el curso de alemán. Acordad destino, transporte, comida y qué hacer si llueve."
+    },
+    {
+      "id": "tema-2",
+      "tipo": "Presentar un tema",
+      "texto": "Presenta el tema «Comprar por internet o en tiendas». Incluye introducción, experiencia propia, situación en tu país, ventajas, inconvenientes, opinión y cierre."
+    },
+    {
+      "id": "opinion-2",
+      "tipo": "Opinar y responder",
+      "texto": "Alguien ha presentado el tema «Vivir sin coche». Da tu opinión, haz una pregunta y responde: «Wie wichtig ist ein Auto in Ihrem Land?»."
+    },
+    {
+      "id": "plan-3",
+      "tipo": "Planear algo juntos",
+      "texto": "Una amiga está en el hospital y queréis ayudarla. Decidid cuándo visitarla, qué llevarle y quién cuida de su gato."
+    },
+    {
+      "id": "tema-3",
+      "tipo": "Presentar un tema",
+      "texto": "Presenta el tema «Aprender idiomas de mayor». Incluye introducción, experiencia propia, situación en tu país, ventajas, dificultades, opinión y cierre."
+    }
+  ],
+  "retos": [
+    "Pide algo por teléfono o en persona y mantén el alemán hasta el final.",
+    "Haz tres preguntas a una persona nativa sobre su fin de semana.",
+    "Envía una nota de voz de un minuto en alemán.",
+    "Cuando te respondan en otro idioma, di: «Können wir bitte Deutsch sprechen?».",
+    "Cuenta a alguien una anécdota corta usando el Perfekt.",
+    "Pide a una persona nativa que te corrija una sola cosa.",
+    "Pregunta una dirección o un horario aunque ya sepas la respuesta.",
+    "Da tu opinión sobre una noticia en una conversación o un tándem."
+  ]
+}

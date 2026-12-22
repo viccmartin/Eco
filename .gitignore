@@ -1,0 +1,10 @@
+# Libros y material con derechos de autor: nunca al repositorio
+libros/
+*.pdf
+*.epub
+
+node_modules/
+.env
+.claude/settings.local.json
+.DS_Store
+Thumbs.db
